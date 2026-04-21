@@ -1,9 +1,11 @@
-import React from 'react'
+import React, { useEffect } from 'react'
 import Nav from './pages/Nav'
 import Card from './components/Card'
 import CardData from './components/CardData'
 import { Route, Router, Routes } from 'react-router-dom'
 import Mon from './pages/Mon'
+import Home from './pages/Home'
+
 
 
 const App = () => {
@@ -190,18 +192,22 @@ const App = () => {
 ]
  }
 ]
-// const now = new Date().getDay();
 
 
-// console.log(now)
- localStorage.setItem("data",JSON.stringify(data))
+
   return (
     <div>
-      <Nav/>
+   
      
-      <Routes>
-        <Route path='/:id' element={<Mon data={data}/>}/>
+      <Routes> 
+        <Route path='/' element={ <Home data={data}/>}> 
+        <Route path="/:id" element={<Mon data={data}/>}/>
+
+        </Route>
+      
+          
       </Routes>
+   
       
     </div>
   )
