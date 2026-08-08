@@ -6,7 +6,7 @@ const Card = (props) => {
     const para =useParams();
    const now = new Date().getDay();
    let day = now-1;
-  if(day<0){
+  if(day<0 || day>4){
     day=0
   }
 

@@ -7,7 +7,7 @@ const Nav = () => {
 
   const now = new Date().getDay();
   let day = now- 1;
-  (day < 0) ? day = 0 : day = day
+  (day < 0 || day>4) ? day = 0 : day = day
 
 
   return (
