@@ -8,6 +8,7 @@ import Home from './pages/Home'
 
 
 
+
 const App = () => {
  const data =[{
   id:0,
@@ -202,6 +203,7 @@ const App = () => {
       <Routes> 
         <Route path='/' element={ <Home data={data}/>}> 
         <Route path="/:id" element={<Mon data={data}/>}/>
+
 
         </Route>
       

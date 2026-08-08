@@ -1,27 +1,23 @@
-import React, { useEffect, useState } from 'react'
+import React, { useContext, useEffect, useState } from 'react'
 import CardData from './CardData'
 import { useParams } from 'react-router-dom'
+import { DayContext } from '../Day.context';
 
 const Card = (props) => {
     const para =useParams();
-   const now = new Date().getDay();
-   let day = now-1;
-  if(day<0 || day>4){
-    day=0
-  }
+    const {day,setday} = useContext(DayContext);
+    const [id, setid] = useState(day)
 
-   const [id, setid] = useState(day)
 
-   function handleId(ids){
-   setid(ids)
-   }
+
+
 
    useEffect(()=>{
-    if(para.id){
-    handleId(para.id)    
-    }
     
-   },[para.id])
+    setid(day)   
+    
+    
+   },[day])
     return (<div>
 
             {

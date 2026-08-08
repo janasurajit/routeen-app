@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useContext, useEffect } from 'react'
 import Nav from './Nav'
 import Card from '../components/Card'
 
@@ -7,7 +7,7 @@ import Card from '../components/Card'
 
 const Home = (props) => {
 
-
+  
   return (
     <div className='text-white h-screen w-full overflow-hidden'>
       <div className="upper bg-gray-800 shadow-md p-2  flex items-center justify-center h-1/5 gap-5 border-white border-2  rounded-2xl  m-2 ">
